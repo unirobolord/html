@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>My Doctor Appointment</title>
+    </head>
+    <body>
+        <h1>&#9877; My Doctor Appointment</h1>
+        <p>Fill out the form below to schedule your doctor appointment.</p><hr>
+
+        <form>
+         <fieldset>
+            <legend>My Information</legend>
+            <label>Your Name</label><br>
+            <input type="text" id="name" placeholder="Enter your name"><br>
+
+            <label>Patient ID</label><br>
+            <input type="password" id="pid" placeholder="Enter your patient ID"><br>
+
+            <label>Date Of Birth</label><br>
+            <input type="date" id="dob"><br>
+
+         </fieldset>
+
+         <br>
+
+         <fieldset>
+            <legend>Your Visit</legend>
+            <label>Choose Your Doctor</label><br>
+            <select id="doctor">
+                <option valur="">--Select a Doctor--</option>
+                <option value="Dr.Smith">Dr. Smith</option>
+                <option value="Dr.Jones">Dr. Jones</option>
+                <option value="Dr.Boom">Dr. Boom</option>
+            </select><br><br>
+
+            <label>Why are you visiting?</label><br>
+            <input type="radio" name="reason" value="Fever">Fever<br>
+            <input type="radio" name="reason" value="Cough">Cough<br>
+            <input type="radio" name="reason" value="Headache">Headache<br>
+            <input type="radio" name="reason" value="Other">Other<br><br>
+
+            <label>Additional Notes For Doctor</label><br>
+            <textarea id="notes" rows="4" cols="50" placeholder="Enter any additional notes for the doctor"></textarea><br><br>
+
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+               <legend>Preferred Visit Day</legend>
+
+                <input type="checkbox" name="day" value="Monday">Monday<br>
+                <input type="checkbox" name="day" value="Tuesday">Tuesday<br>   
+                <input type="checkbox" name="day" value="Wednesday">Wednesday<br>
+            </fieldset>
+
+            <br>
+            <input type="submit" value="Book My Appointment">
+        </form>
+    </body>
+</html>
