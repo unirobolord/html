@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Book Donation</title>
+</head>
+
+<body
+    style="font-family: Arial, sans-serif; line-height: 1.6; margin: 20px; background-color: #1E1E1E; color: #D4D4D4;">
+    <h1>&#128218; Book Donation Form</h1>
+    <p>Fill out the form below to donate your books and help others learn.</p>
+    <hr>
+
+    <form>
+        <fieldset>
+            <legend>My Information</legend>
+            <label>Your Name</label><br>
+            <input type="text" id="name" placeholder="Enter your name"><br>
+
+            <label>Contact Number</label><br>
+            <input type="tel" id="phone" placeholder="Enter your contact number"><br>
+
+            <label>Email Address</label><br>
+            <input type="email" id="email" placeholder="Enter your email"><br>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Book Details</legend>
+            <label>Book Title</label><br>
+            <input type="text" id="book" placeholder="Enter the book title"><br><br>
+
+            <label>Choose Book Category</label><br>
+            <select id="category">
+                <option value="">--Select a Category--</option>
+                <option value="Story Books">Story Books</option>
+                <option value="Science">Science</option>
+                <option value="Mathematics">Mathematics</option>
+                <option value="General Knowledge">General Knowledge</option>
+                <option value="Novels">Novels</option>
+            </select><br><br>
+
+            <label>Condition Of The Book</label><br>
+            <input type="radio" name="condition" value="New">New<br>
+            <input type="radio" name="condition" value="Good">Good<br>
+            <input type="radio" name="condition" value="Used">Used<br>
+            <input type="radio" name="condition" value="Old">Old<br><br>
+
+            <label>Number Of Books To Donate</label><br>
+            <input type="number" id="quantity" placeholder="Enter quantity"><br><br>
+
+            <label>Additional Notes</label><br>
+            <textarea id="notes" rows="4" cols="50"
+                placeholder="Enter any additional information about your books"></textarea><br><br>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Preferred Donation Day</legend>
+
+            <input type="checkbox" name="day" value="Monday">Monday<br>
+            <input type="checkbox" name="day" value="Tuesday">Tuesday<br>
+            <input type="checkbox" name="day" value="Wednesday">Wednesday<br>
+            <input type="checkbox" name="day" value="Thursday">Thursday<br>
+            <input type="checkbox" name="day" value="Friday">Friday<br>
+        </fieldset>
+
+        <br>
+        <input type="submit" value="Donate My Books">
+    </form>
+</body>
+
+</html>
