@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>My Food Menu</title>
+
+    <style>
+        h1{
+            color: #e65c00;
+        }
+
+        h1+p{
+            background: #ffe0b2;
+            padding:10px 20px;
+            border-radius: 8px;
+            color: #bf360c;
+            display: inline-block;
+        }
+        
+        ul{
+           padding: 0;
+           margin-top: 20px;
+        }
+
+        ul>li{
+            list-style: none;
+            font-size: 18px;
+            margin-bottom: 10px;
+            font-weight: bold;
+            color: #5d4037;
+            padding: 10px 20px;
+            margin: 6px auto;
+            width: 260px;
+            background:#fff3e0;
+            border-radius: 8px;
+        }
+
+        ul>li:nth-child(3){
+            background: #ffe082;
+            color:#e65c00;
+        } 
+
+        .desc{
+            font-size: 16px;
+            color: #bf360c;
+            margin-top: 20px;
+            max-width: 400px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .desc::first-letter{
+            font-size: 220%;
+            font-weight: bold;
+            color: #e65100;
+        }
+
+        .links{
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        a{
+            color:#e65c00;
+            text-decoration: none;
+            font-size: 18px;
+            margin: 0 12px;
+            padding:8px 18px;
+            border: 2px solid #e65c00;
+            border-radius: 8px;
+        }
+
+        a:hover{
+            background : #e65c00;
+            color: white;
+        }
+        
+</style>
+</head>
+
+<body style="font-family: Arial, sans-serif; line-height: 1.6; margin: 20px; background-color:#fff3e0; color: #5d4037;">
+    <h1>My Food Menu</h1>
+    <p>Pick your favorite dish and dig in !!</p>
+
+    <ul>
+        <li>Pizza</li>
+        <li>Burger</li>
+        <li>Salad</li>
+        <li>Tacos - Our Chef's Special</li>
+        <li>Noodles</li>
+        <li>Ice Cream</li>
+    </ul>
+
+    <p class="desc">Every dish on this menu is made with love and lots of flavor!</p>
+
+    <div class="links">
+        <a href="#">Order Now</a>
+        <a href="#">View Full Menu</a>
+    </div>
+
+</body>
