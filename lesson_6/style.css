@@ -1,0 +1,27 @@
+body{
+    background-color: darkblue;
+    font-family: Arial, sans-serif;
+}
+
+.fact-file{
+    background-color: lightcoral;
+    color:darkslategray;
+    width:260px;
+    padding:25px;
+    border:4px solid forestgreen;
+    margin:30px;
+}
+
+.animal-name{
+    color:aliceblue;
+    font-size:22px;
+}
+
+.detail{
+    color:darkslategray;
+}
+
+.cool-fact{
+    color:blanchedalmond;
+    font-style:italic;
+}
